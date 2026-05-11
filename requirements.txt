@@ -1,0 +1,3 @@
+streamlit
+pandas
+viko_shared @ git+https://github.com/SAEng-design/viko_shared.git
